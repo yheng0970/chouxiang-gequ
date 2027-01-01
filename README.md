@@ -37,6 +37,26 @@
 
 ## 快速开始
 
+### 一键安装（推荐）
+
+Agent Skills 通用安装命令（Claude Code、Cursor、Codex 等）：
+
+```bash
+npx skills add yheng0970/chouxiang-gequ
+```
+
+全局安装：
+
+```bash
+npx skills add yheng0970/chouxiang-gequ -g
+```
+
+或者直接发给 AI Agent：
+
+> 请帮我安装 https://github.com/yheng0970/chouxiang-gequ 这个 skill。
+
+### 手动安装
+
 1. 下载本仓库：
 
    ```bash
